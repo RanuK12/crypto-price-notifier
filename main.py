@@ -39,7 +39,11 @@ def load_config():
             sys.exit(1)
         return cfg
     except FileNotFoundError:
-        sys.stderr.write("ERROR: No se encontró config.yaml.\n")
+        sys.stderr.write(
+            "ERROR: No se encontró config.yaml.\n"
+            "Crea una copia del ejemplo: cp config.example.yaml config.yaml\n"
+            "Luego edita config.yaml con tu token de Telegram y los precios a vigilar.\n"
+        )
         sys.exit(1)
 
 # Load configuration from file
@@ -215,7 +219,11 @@ def load_config():
             sys.exit(1)
         return cfg
     except FileNotFoundError:
-        sys.stderr.write("ERROR: No se encontró config.yaml.\n")
+        sys.stderr.write(
+            "ERROR: No se encontró config.yaml.\n"
+            "Crea una copia del ejemplo: cp config.example.yaml config.yaml\n"
+            "Luego edita config.yaml con tu token de Telegram y los precios a vigilar.\n"
+        )
         sys.exit(1)
 
 def main():
